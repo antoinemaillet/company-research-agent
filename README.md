@@ -7,8 +7,7 @@ it fetches real market data and news with tools, then returns a **structured, va
 Built with [Pydantic AI](https://ai.pydantic.dev/), Google Gemini (free tier) and
 [yfinance](https://github.com/ranaroussi/yfinance).
 
-**Status:** the agent, its tools and the evaluation script are complete. End-to-end runs and the
-evaluation results are in progress (the free Gemini tier is often overloaded) and will be added here.
+**Evaluation results:** being collected; they will be added here.
 
 ## How it works
 
@@ -33,7 +32,7 @@ evaluation results are in progress (the free Gemini tier is often overloaded) an
 Requires [uv](https://docs.astral.sh/uv/) (`brew install uv` on macOS).
 
 ```bash
-git clone <this repo> && cd company-research-agent
+git clone https://github.com/antoinemaillet/company-research-agent.git && cd company-research-agent
 uv sync                      # creates .venv with the exact versions from uv.lock
 cp .env.example .env         # then paste your free key from https://aistudio.google.com/apikey
 ```
@@ -94,3 +93,7 @@ make. The facts of a few reports will therefore also be checked by hand against 
 ## Author
 
 Antoine Maillet
+
+## License
+
+[MIT](LICENSE)
