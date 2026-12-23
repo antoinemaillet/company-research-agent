@@ -1,0 +1,17 @@
+[project]
+name = "company-research-agent"
+version = "0.1.0"
+description = "A small LLM agent that researches a listed company and returns a validated report"
+readme = "README.md"
+authors = [
+    { name = "Antoine Maillet", email = "antoinemaillet@student-cs.fr" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic-ai-slim[google]>=2.83.0",
+    "python-dotenv>=1.2.4",
+    "yfinance>=1.9.0",
+]
+
+[tool.uv]
+package = false
